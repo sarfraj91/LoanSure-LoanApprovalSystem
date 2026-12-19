@@ -337,7 +337,7 @@ def section(title: str, copy: str) -> None:
 
 
 def money(value: float) -> str:
-    return f"${value:,.0f}"
+    return f"Rs.{value:,.0f}"
 
 
 try:
